@@ -1,0 +1,11 @@
+use step by step-
+
+- apt update
+
+- apt upgrade
+
+auto install skript-
+ 
+   bash <(curl -s https://pterodactyl-installer.se)
+
+
